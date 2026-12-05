@@ -6354,7 +6354,7 @@ Prægtig er Guds Himmel!
 Skøn er sjælenes pilgrimsgang!
 Gennem de favre
 riger på jorden
-går vi til Paradis med sang.
+gå vi til Paradis med sang.
 
 Tider skal komme,
 tider skal henrulle,
